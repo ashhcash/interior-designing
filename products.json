@@ -1,0 +1,145 @@
+[
+    {
+        "id": 1,
+        "name": "Chess Piece",
+        "price": 3,
+        "image": "wallpaper/wallpaper2.png"
+    }
+,
+
+
+    {
+        "id": 2,
+        "name": "Cozy Room",
+        "price": 5,
+        "image": "wallpaper/cozyroom_gif.gif"
+    }
+,
+
+    {
+        "id": 3,
+        "name": "Rocky Mountain",
+        "price": 2,
+        "image": "wallpaper/rocks.png"
+    }
+,
+
+    {
+        "id": 4,
+        "name": "Mountain Scenery",
+        "price": 2,
+        "image": "wallpaper/train2.png"
+    }
+,
+
+    {
+        "id": 5,
+        "name": "Train View",
+        "price": 2,
+        "image": "wallpaper/train.png"
+    }
+,
+
+    {
+        "id": 6,
+        "name": "Riverside",
+        "price": 2,
+        "image": "wallpaper/river.png"
+    }
+,
+
+    {
+        "id": 7,
+        "name": "Taj Mahal",
+        "price": 2,
+        "image": "wallpaper/taj.png"
+    }
+,
+
+    {
+        "id": 8,
+        "name": "Subway Scene",
+        "price": 3,
+        "image": "wallpaper/wp6.jpg"
+    }
+,
+
+    {
+        "id": 9,
+        "name": "Rainy Road",
+        "price": 2,
+        "image": "wallpaper/road.png"
+    }
+,
+
+    {
+        "id": 10,
+        "name": "Mountain Road",
+        "price": 2,
+        "image": "wallpaper/roads.png"
+    }
+,
+
+    {
+        "id": 11,
+        "name": "Lakeside",
+        "price": 2,
+        "image": "wallpaper/lake.png"
+    }
+,
+
+    {
+        "id": 12,
+        "name": "Rocky Mountain View",
+        "price": 2,
+        "image": "wallpaper/mountain.png"
+    }
+,
+
+    {
+        "id": 13,
+        "name": "Blue Mountain",
+        "price": 2,
+        "image": "wallpaper/mountain1.png"
+    }
+,
+
+    {
+        "id": 14,
+        "name": "Rocky Mountain2",
+        "price": 2,
+        "image": "wallpaper/mountain2.png"
+    }
+,
+
+    {
+        "id": 15,
+        "name": "Evening Sky",
+        "price": 2,
+        "image": "wallpaper/clg1.png"
+    }
+,
+
+    {
+        "id": 16,
+        "name": "Graffiti",
+        "price": 2,
+        "image": "wallpaper/clg2.png"
+    }
+,
+
+    {
+        "id": 17,
+        "name": "Cloudy Sky",
+        "price": 2,
+        "image": "wallpaper/clouds.jpg"
+    }
+,
+
+    {
+        "id": 18,
+        "name": "Night Sky",
+        "price": 2,
+        "image": "wallpaper/PXL_20231013_180140641.jpg"
+    }
+]
